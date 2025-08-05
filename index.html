@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gleicy Santos Beauty - Estética e Beleza em Goiânia</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #faf3f0;
+            color: #333;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .slogan {
+            font-style: italic;
+            font-size: 1.2rem;
+        }
+        
+        nav {
+            background-color: #fff;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        nav li {
+            margin: 0 1.5rem;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #ff9a9e;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #f47b7f;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        section {
+            margin-bottom: 3rem;
+        }
+        
+        h2 {
+            color: #ff9a9e;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-size: 2rem;
+            border-bottom: 2px solid #ff9a9e;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+        
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .service-info {
+            padding: 1.5rem;
+        }
+        
+        .service-info h3 {
+            color: #ff9a9e;
+            margin-bottom: 0.5rem;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 2rem;
+        }
+        
+        .contact-card {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin: 1rem;
+            text-align: center;
+            width: 250px;
+        }
+        
+        .contact-card i {
+            font-size: 2rem;
+            color: #ff9a9e;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-card a {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .contact-card a:hover {
+            color: #ff9a9e;
+        }
+        
+        .location {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            margin-top: 2rem;
+        }
+        
+        .location-text {
+            flex: 1;
+            min-width: 300px;
+            padding: 1rem;
+        }
+        
+        .location-map {
+            flex: 1;
+            min-width: 300px;
+            height: 300px;
+            background-color: #eee;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+        
+        .social-icons {
+            margin: 1rem 0;
+        }
+        
+        .social-icons a {
+            color: white;
+            margin: 0 0.5rem;
+            font-size: 1.5rem;
+            transition: color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: #ff9a9e;
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.5rem 0;
+            }
+            
+            .location {
+                flex-direction: column;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Gleicy Santos Beauty</div>
+        <div class="slogan">Realçando sua beleza natural</div>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#cursos">Cursos</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><a href="#localizacao">Localização</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section id="servicos">
+            <h2>Nossos Serviços</h2>
+            <div class="services">
+                <div class="service-card">
+                    <img src="https://www.troisbeaute.com.br/wp-content/uploads/2020/07/istock-1180649860.jpg" alt="Designer de sobrancelhas" class="service-img">
+                    <div class="service-info">
+                        <h3>Designer de Sobrancelhas</h3>
+                        <p>Modelagem perfeita para valorizar seu olhar com técnicas profissionais.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <img src="https://www.institutodavisao.com/wp-content/uploads/elementor/thumbs/01_Extensao-de-Cilios-fio-a-fio-r44da1fm9krd5ajwytw0i6kv9yzi4s7y6ny24qyi8a.png" alt="Extensão de cílios" class="service-img">
+                    <div class="service-info">
+                        <h3>Extensão de Cílios</h3>
+                        <p>Cílios mais longos, volumosos e naturais que duram semanas.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <img src="https://www.gabryelaalbernaz.pt/img/cache/micropigmentacao_de_sobrancelhas_2/gabryela-albernaz-micropigmentacao-sobrancelhas-shadowqueen_w850_h500.webp?20230717195235" alt="Micropigmentação" class="service-img">
+                    <div class="service-info">
+                        <h3>Micropigmentação</h3>
+                        <p>Técnica de maquiagem semipermanente para sobrancelhas e lábios.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <img src="https://beauty365.com.br/wp-content/uploads/2025/04/Brow-Lamination-em-Londrina-1024x576.png" alt="Brow Lamination" class="service-img">
+                    <div class="service-info">
+                        <h3>Brow Lamination</h3>
+                        <p>Tratamento que alisa e fixa os pelos das sobrancelhas para um efeito perfeito.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <img src="https://blog.odontoequipamentos.com.br/wp-content/uploads/2025/05/dermaplaning-procedimento.png" alt="Dermaplaning" class="service-img">
+                    <div class="service-info">
+                        <h3>Dermaplaning</h3>
+                        <p>Esfoliação física que remove pelos e células mortas para uma pele radiante.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <img src="https://www.dermaclub.com.br/dw/image/v2/AAFM_PRD/on/demandware.static/-/Sites-dermaclub-br-Library/pt_BR/dwd1ff6d5b/lash-lifting.jpg?sw=2000&q=70" alt="Lash Lifting" class="service-img">
+                    <div class="service-info">
+                        <h3>Lash Lifting</h3>
+                        <p>Levantamento e curvatura dos cílios naturais para um efeito de alongamento.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <img src="https://blog.aricanduva.com.br/wp-content/uploads/2023/06/O-que-%C3%A9-o-Hydra-Gloss-Lips-min-1536x1024.jpeg" alt="Hidra Gloss" class="service-img">
+                    <div class="service-info">
+                        <h3>Hidra Gloss</h3>
+                        <p>Hidratação profunda com efeito gloss para lábios macios e volumosos.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <img src="https://sbdrs.org.br/wp-content/uploads/2019/08/BB-Glow-Postagem-540x454.jpg" alt="BB Glow" class="service-img">
+                    <div class="service-info">
+                        <h3>BB Glow</h3>
+                        <p>Tratamento facial que uniformiza o tom da pele com efeito semipermanente.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="cursos">
+            <h2>Cursos Profissionalizantes</h2>
+            <div class="services">
+                <div class="service-card">
+                    <img src="https://educacional.ikesaki.com.br/imagens/cursos/18.jpg" alt="Curso de Designer de Sobrancelhas" class="service-img">
+                    <div class="service-info">
+                        <h3>Curso de Designer de Sobrancelhas</h3>
+                        <p>Aprenda as melhores técnicas de design e modelagem de sobrancelhas.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <img src="https://www.pe.senac.br/wp-content/uploads/2019/05/654.jpg" alt="Curso de Extensão de Cílios" class="service-img">
+                    <div class="service-info">
+                        <h3>Curso de Extensão de Cílios</h3>
+                        <p>Domine as técnicas de aplicação de extensões de cílios fio a fio.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <img src="https://esteticagroup.com.br/wp-content/uploads/2022/05/hg2.png.webp" alt="Curso de Micropigmentação" class="service-img">
+                    <div class="service-info">
+                        <h3>Curso de HidraGloss</h3>
+                        <p>Torne-se especialista em tratamento estético labial que visa hidratar profundamente, revitalizar e rejuvenescer os lábios.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contato">
+            <h2>Entre em Contato</h2>
+            <div class="contact-info">
+                <div class="contact-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p><a href="https://wa.me/5562981267472">(62) 98126-7472</a></p>
+                </div>
+                
+                <div class="contact-card">
+                    <i class="fab fa-instagram"></i>
+                    <h3>Instagram</h3>
+                    <p><a href="https://instagram.com/gleicysantosbeauty" target="_blank">@gleicysantosbeauty</a></p>
+                </div>
+                
+                <div class="contact-card">
+                    <i class="fab fa-facebook"></i>
+                    <h3>Facebook</h3>
+                    <p><a href="https://www.facebook.com/profile.php?id=100083239755353" target="_blank">Gleicy S.Beauty</a></p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="localizacao">
+    <h2>Onde Estamos</h2>
+    <div class="location">
+        <div class="location-text">
+            <h3>Gleicy Santos Beauty</h3>
+            <p>Avenida Anhanguera nº 4321</p>
+            <p>Setor Central - Goiânia/GO</p>
+            <p>Atendimento com horário marcado</p>
+        </div>
+        <div class="location-map">
+            <!-- Mapa do Google Maps incorporado para o endereço correto -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3821.185258454082!2d-49.25383792468683!3d-16.67597198392545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935ef2a694f5f9a9%3A0x1a9e0a1e71e1a1a1!2sAv.%20Anhanguera%2C%204321%20-%20Setor%20Central%2C%20Goi%C3%A2nia%20-%20GO%2C%2074010-010!5e0!3m2!1spt-BR!2sbr!4v1690838400000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </div>
+</section>
+    </div>
+    
+    <footer>
+        <div class="social-icons">
+            <a href="https://wa.me/5562981267472" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://instagram.com/gleicysantosbeauty" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/profile.php?id=100083239755353" target="_blank"><i class="fab fa-facebook"></i></a>
+        </div>
+        <p>© 2023 Gleicy Santos Beauty - Todos os direitos reservados</p>
+        <p>Desenvolvido com ❤️ para sua beleza</p>
+    </footer>
+</body>
+</html>
